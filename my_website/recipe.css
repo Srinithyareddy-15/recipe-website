@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+
+/* Main container for recipe pages */
+
+.container {
+    max-width: 700px;
+    background: white;
+    padding: 20px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #bbb;
+}
+
+h1 {
+    text-align: center;
+    color: #1b0330;
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+h2 {
+    color: #1b0330;
+    margin-top: 20px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+
+/* Home page recipe images */
+
+.recipe-box {
+    display: inline-block;
+    width: 200px;
+    margin: 15px;
+    text-align: center;
+}
+
+.recipe-box img {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px gray;
+}
+
+.recipe-box p {
+    font-size: 18px;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+
+/* Image styling on recipe pages */
+
+img {
+    width: 300px;
+    height: 300px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+
+/* Links */
+
+a {
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* Lists */
+
+ul,
+ol {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+
+/* Back button styling */
+
+.back-btn {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #0066cc;
+}
+
+p {
+    text-align: center;
+}
+
+.recipe1 h2 {
+    text-align: left;
+    color: #1b0330;
+}
+
+.recipe2 h2 {
+    text-align: left;
+    color: #1b0330;
+}
+
+.recipe3 h2 {
+    text-align: left;
+    color: #1b0330;
+}
+
+.recipe4 h2 {
+    text-align: left;
+    color: #1b0330;
+}
+
+.recipe5 h2 {
+    text-align: left;
+    color: #1b0330;
+}
+
+body {
+    background-color: white;
+    color: black;
+    transition: 0.3s;
+    text-align: center;
+    padding: 10px;
+}
+
+.dark {
+    background-color: #121212;
+    color: white;
+}
